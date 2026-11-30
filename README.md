@@ -675,12 +675,11 @@ Both projects explore specialized AI agents, tool-based reasoning, and practical
 <img src="https://github.com/mmuzammilansari.png?size=120" width="100" />
 </a>
 
-### Muhammad Muzammil Ansari
+### Abdul Salam
 
-*Artificial Intelligence • Software Engineering • Multi-Agent Systems*
-
-[![GitHub](https://img.shields.io/badge/GitHub-mmuzammilansari-181717?style=for-the-badge&logo=github)](https://github.com/mmuzammilansari)
-
+*Artificial Intelligence • Software Engineering • Multi-Agent Systems . computer science*
+(https://github.com/abdulsalam24052-oss)
+https://avatars.githubusercontent.com/u/330015647?v=4
 </div>
 
 ---
