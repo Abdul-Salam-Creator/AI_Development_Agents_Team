@@ -671,8 +671,8 @@ Both projects explore specialized AI agents, tool-based reasoning, and practical
 
 <div align="center">
 
-<a href="https://github.com/mmuzammilansari">
-<img src="https://github.com/mmuzammilansari.png?size=120" width="100" />
+<a href="https://github.com/abdulsalam24052-oss">
+<img src="https://github.com/abdulsalam24052-oss.png?size=120" width="100" />
 </a>
 
 ### Abdul Salam
